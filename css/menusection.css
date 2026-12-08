@@ -1,0 +1,192 @@
+/* ===== MENU SECTION ===== */
+.menu {
+    position: relative;
+    width: 100%;
+    background: #6b6575;
+    padding: 80px 5% 100px;
+    overflow: hidden;
+}
+
+/* ===== MENU HEADER ===== */
+.menu-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px;
+}
+
+.menu-title {
+    font-family: var(--font-heading);
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.menu-description {
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.menu-divider {
+    width: 50px;
+    height: 2px;
+    background: var(--white);
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+/* ===== MENU CONTAINER ===== */
+.menu-container {
+    display: flex;
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== MENU COLUMNS ===== */
+.menu-column {
+    flex: 1;
+    padding: 50px 45px;
+    position: relative;
+}
+
+.menu-drink {
+    background: #6b6575;
+    z-index: 2;
+    border-radius: 20px 0 0 20px;
+    box-shadow: 5px 0 30px rgba(0, 0, 0, 0.15);
+}
+
+.menu-eat {
+    background: #b88a94;
+    z-index: 1;
+    border-radius: 0 20px 20px 0;
+    margin-left: -20px;
+    padding-left: 65px;
+}
+
+.menu-column-title {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 35px;
+}
+
+/* ===== MENU ITEM ===== */
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px 0;
+    border-bottom: 1.5px dashed rgba(255, 255, 255, 0.35);
+    transition: transform 0.3s ease;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.menu-item:hover {
+    transform: translateX(5px);
+}
+
+.menu-item-icon {
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    background: rgba(240, 200, 180, 0.5);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.menu-item-icon img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.menu-item-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.menu-item-name {
+    font-family: var(--font-body);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 4px;
+}
+
+.menu-item-desc {
+    font-family: var(--font-body);
+    font-size: 0.78rem;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.5;
+}
+
+.menu-item-price {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--white);
+    white-space: nowrap;
+    margin-left: 10px;
+}
+
+/* ===== RESPONSIVE - TABLET ===== */
+@media (max-width: 1024px) {
+    .menu { padding: 60px 4% 80px; }
+    .menu-title { font-size: 3.2rem; }
+    .menu-column { padding: 40px 30px; }
+    .menu-eat { margin-left: -15px; padding-left: 45px; }
+    .menu-column-title { font-size: 1.7rem; }
+}
+
+/* ===== RESPONSIVE - MOBILE ===== */
+@media (max-width: 768px) {
+    .menu { padding: 50px 4% 60px; }
+    .menu-title { font-size: 2.5rem; }
+    .menu-description { font-size: 0.88rem; }
+    .menu-header { margin-bottom: 40px; }
+    .menu-container { flex-direction: column; border-radius: 16px; }
+    .menu-drink { border-radius: 16px 16px 0 0; box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1); }
+    .menu-eat { margin-left: 0; padding-left: 30px; border-radius: 0 0 16px 16px; }
+    .menu-column { padding: 35px 25px; }
+    .menu-column-title { font-size: 1.6rem; margin-bottom: 25px; }
+    .menu-item { gap: 14px; padding: 15px 0; }
+    .menu-item-icon { width: 52px; height: 52px; min-width: 52px; }
+    .menu-item-icon img { width: 36px; height: 36px; }
+    .menu-item-name { font-size: 0.95rem; }
+    .menu-item-desc { font-size: 0.72rem; }
+    .menu-item-price { font-size: 1rem; }
+}
+
+@media (max-width: 480px) {
+    .menu { padding: 40px 3% 50px; }
+    .menu-title { font-size: 2rem; }
+    .menu-description { font-size: 0.82rem; line-height: 1.6; }
+    .menu-column { padding: 25px 18px; }
+    .menu-eat { padding-left: 18px; }
+    .menu-column-title { font-size: 1.4rem; margin-bottom: 20px; }
+    .menu-item { gap: 12px; padding: 12px 0; }
+    .menu-item-icon { width: 46px; height: 46px; min-width: 46px; }
+    .menu-item-icon img { width: 30px; height: 30px; }
+    .menu-item-name { font-size: 0.88rem; }
+    .menu-item-desc { font-size: 0.68rem; }
+    .menu-item-price { font-size: 0.92rem; margin-left: 6px; }
+}

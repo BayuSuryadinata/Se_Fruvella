@@ -1,0 +1,39 @@
+
+/* FRUVELLA TASTE QUIZ */
+.taste-quiz-section{padding:100px 6%;background:#e9eddf;color:#304e37}
+.taste-quiz-inner{max-width:940px;margin:0 auto}
+.taste-quiz-heading{max-width:680px;margin:0 auto 42px;text-align:center}
+.taste-quiz-heading h2{margin:8px 0 14px;color:#2f5038;font:700 clamp(2.2rem,4vw,3.5rem)/1.15 'Cormorant Garamond',serif}
+.taste-quiz-heading>p:not(.section-kicker){color:#68756a;font-size:.9rem;line-height:1.8}
+.taste-quiz-divider{display:block;width:52px;height:2px;margin:22px auto 0;background:#d6a467}
+.taste-quiz-card{padding:clamp(22px,5vw,48px);border:1px solid #dfe4d6;border-radius:8px;background:#fffdf8;box-shadow:0 18px 50px rgba(44,65,45,.08)}
+.taste-progress{display:flex;align-items:center;justify-content:center;max-width:300px;margin:0 auto 34px}
+.taste-progress-step{display:grid;place-items:center;width:34px;height:34px;flex:0 0 34px;border:1px solid #d9dfd2;border-radius:50%;color:#879183;font-size:.7rem;font-weight:700}
+.taste-progress-step.active,.taste-progress-step.completed{border-color:#426b4c;background:#426b4c;color:#fffdf8}
+.taste-progress-line{height:1px;flex:1;background:#d9dfd2}
+.taste-question{min-width:0;margin:0;padding:0;border:0}
+.taste-question+.taste-question{margin-top:30px;padding-top:27px;border-top:1px solid #eceee6}
+.taste-question legend{width:100%;margin-bottom:16px;color:#304e37;font:700 clamp(1.05rem,2vw,1.35rem) 'Cormorant Garamond',serif}
+.taste-question legend span{display:block;margin-bottom:7px;color:#a77b48;font:700 .6rem Arial,sans-serif;letter-spacing:.15em}
+.taste-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.taste-option{display:flex;flex-direction:column;align-items:flex-start;min-height:130px;padding:17px;border:1px solid #dce2d7;border-radius:5px;background:#fff;cursor:pointer;transition:border-color .2s,background .2s,transform .2s}
+.taste-option:hover{border-color:#789778;transform:translateY(-2px)}
+.taste-option:has(input:checked){border:2px solid #426b4c;padding:16px;background:#f1f5ed}
+.taste-option input{position:absolute;opacity:0;pointer-events:none}
+.taste-option:focus-within{outline:2px solid #a77b48;outline-offset:3px}
+.taste-option-emoji{margin-bottom:8px;font-size:1.6rem}.taste-option strong{color:#304e37;font-size:.83rem}
+.taste-option small{margin-top:4px;color:#788174;font-size:.68rem;line-height:1.5}
+.taste-quiz-submit,.taste-add-button{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:30px;padding:16px 18px;border:0;border-radius:3px;background:#426b4c;color:#fffdf8;font:700 .72rem Arial,sans-serif;letter-spacing:.08em;cursor:pointer;transition:background .2s}
+.taste-quiz-submit:hover,.taste-add-button:hover{background:#304e37}.taste-quiz-error{margin:18px 0 -12px;color:#a33e32;font-size:.75rem}
+.taste-result{margin-top:28px;padding-top:28px;border-top:1px solid #e9e9df}.taste-result-kicker{color:#a77b48;font-size:.62rem;font-weight:700;letter-spacing:.16em}
+.taste-result h3{margin:7px 0 18px;color:#2f5038;font:700 1.6rem 'Cormorant Garamond',serif}
+.taste-result-product{display:flex;align-items:center;gap:18px;padding:20px;border-radius:6px;background:#f1f5ed}
+.taste-result-icon{display:grid;place-items:center;width:76px;height:76px;flex:0 0 76px;border-radius:50%;background:#e0e9dc;font-size:2.3rem}
+.taste-result-label{color:#a77b48;font-size:.58rem;font-weight:700;letter-spacing:.13em}
+.taste-result-product h4{margin:4px 0;color:#304e37;font:700 1.25rem 'Cormorant Garamond',serif}
+.taste-result-product p:not(.taste-result-label){margin:0 0 7px;color:#68756a;font-size:.76rem;line-height:1.6}
+.taste-result-product strong{color:#426b4c;font-size:.8rem}.taste-flavour-notes{margin-top:18px;padding:16px 18px;border-left:3px solid #d6a467;background:#faf8f0}
+.taste-flavour-notes h4{margin:0 0 6px;color:#304e37;font:700 1rem 'Cormorant Garamond',serif}.taste-flavour-notes p{margin:0;color:#68756a;font-size:.76rem;line-height:1.7}
+.taste-alternative{margin:15px 0 0;color:#68756a;font-size:.75rem;line-height:1.6}.taste-reset-button{display:block;margin:15px auto 0;padding:9px 14px;border:0;background:transparent;color:#426b4c;font:700 .65rem Arial,sans-serif;letter-spacing:.08em;cursor:pointer}
+.taste-quiz-note{margin:18px 0 0;color:#788174;font-size:.68rem;text-align:center}
+@media(max-width:600px){.taste-quiz-section{padding:65px 4%}.taste-options{gap:9px}.taste-option{min-height:125px;padding:13px}.taste-option:has(input:checked){padding:12px}.taste-result-product{align-items:flex-start;gap:13px;padding:15px}.taste-result-icon{width:58px;height:58px;flex-basis:58px;font-size:1.8rem}}

@@ -1,0 +1,168 @@
+/* ===== HERO SECTION ===== */
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+}
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    /* Background image minuman - TANPA overlay biru */
+    background: url('../assets/images/background.jpeg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Efek parallax */
+    overflow: hidden;
+    padding: 120px 5% 80px;
+}
+
+/* Hilangkan overlay biru (::before) */
+.hero::before {
+    display: none;
+}
+
+/* Hero BG kosong (donut dihapus) */
+.hero-bg {
+    display: none;
+}
+
+/* ===== HERO CONTENT ===== */
+.hero-content {
+    position: relative;
+    z-index: 10;
+    max-width: 750px;
+}
+
+.hero-subtitle {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.hero-title {
+    font-family: var(--font-heading);
+    font-size: 4.5rem;
+    font-weight: 900;
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 3px 15px rgba(0, 0, 0, 0.35);
+}
+
+.hero-divider {
+    width: 60px;
+    height: 3px;
+    background: var(--white);
+    margin-bottom: 1.5rem;
+    border-radius: 2px;
+}
+
+.hero-description {
+    font-family: var(--font-body);
+    font-size: 1.15rem;
+    font-weight: 400;
+    color: var(--white);
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+    max-width: 620px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-outline {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--white);
+    border: 2px solid var(--white);
+    padding: 14px 36px;
+    text-transform: uppercase;
+    transition: var(--transition);
+    cursor: pointer;
+    background: transparent;
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: #2a9db5;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== RESPONSIVE - TABLET ===== */
+@media (max-width: 1024px) {
+    .hero {
+        padding: 100px 5% 60px;
+    }
+
+    .hero-title {
+        font-size: 3.5rem;
+    }
+
+    .hero-description {
+        font-size: 1.05rem;
+    }
+}
+
+/* ===== RESPONSIVE - MOBILE ===== */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 100vh;
+        padding: 90px 6% 60px;
+        align-items: center;
+        background-attachment: scroll; /* Hilangkan parallax di mobile */
+        background-position: center 20%;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .hero-divider {
+        width: 50px;
+        margin-bottom: 1rem;
+    }
+
+    .hero-description {
+        font-size: 0.95rem;
+        margin-bottom: 2rem;
+    }
+
+    .btn-outline {
+        padding: 12px 28px;
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-description {
+        font-size: 0.88rem;
+    }
+}
