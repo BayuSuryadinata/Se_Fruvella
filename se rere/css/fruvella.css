@@ -1,0 +1,209 @@
+/* ===== FRUVELLA BRAND OVERRIDES ===== */
+:root {
+    --primary: #426b4c;
+    --primary-dark: #2f5038;
+    --primary-light: #789b70;
+    --accent-orange: #e9a65a;
+    --cream: #f7f3e9;
+    --cream-deep: #eee6d5;
+    --leaf: #dce8d2;
+    --ink: #26382b;
+    --muted-ink: #657267;
+    --white: #fffdf8;
+}
+body { background: var(--cream); color: var(--ink); }
+.navbar { background: rgba(54, 91, 63, .97); backdrop-filter: blur(12px); }
+.navbar.scrolled { background: rgba(47, 80, 56, .98); }
+.logo { letter-spacing: .18em; }
+.logo-period { color: #f0bd75; }
+.nav-link { color: #fffdf8; }
+.nav-link:hover, .nav-link.active { color: #f2c887; }
+.hero { background-image: url('../assets/images/background.jpeg'); background-position: center 48%; }
+.hero-shade { position:absolute; inset:0; background:linear-gradient(90deg, rgba(24,44,29,.82) 0%, rgba(34,57,38,.64) 48%, rgba(34,57,38,.08) 100%); }
+.hero-content { max-width: 760px; }
+.hero-subtitle { color:#f3d29d; text-transform:uppercase; letter-spacing:.18em; font-size:.9rem; font-weight:600; }
+.hero-title { font-size:clamp(3rem, 6vw, 5.3rem); }
+.hero-divider { background:#e8b875; }
+.hero-description { max-width:560px; }
+.btn-outline { border-color:#f0c58d; color:#fffdf8; border-radius:3px; }
+.btn-outline:hover { background:#f0c58d; color:#29432f; }
+.hero-note { margin-top:25px; color:rgba(255,253,248,.9); font-size:.83rem; letter-spacing:.03em; }
+.hero-note-dot { display:inline-block; width:8px; height:8px; margin-right:8px; background:#e8b875; border-radius:50%; }
+.scroll-cue { position:absolute; z-index:2; right:5%; bottom:34px; color:#fffdf8; font-size:.68rem; letter-spacing:.16em; }
+.scroll-cue span { color:#f0c58d; margin-left:12px; font-size:1.1rem; }
+.about-banner { background:#607b5c; }
+.banner-left { background:#718b67; }
+.banner-img { opacity:.78; }
+.banner-overlay-left { background:rgba(52,82,57,.28); }
+.banner-overlay-right { background:#78966f; }
+.banner-title { font-size:clamp(2.5rem, 5vw, 4.5rem); }
+.section-kicker { color:#d7a96e; font-size:.72rem; font-weight:700; letter-spacing:.2em; margin-bottom:14px; }
+.about-content { background:var(--primary-dark); }
+.about-text { padding-right:7%; }
+.about-heading { color:var(--white); }
+.about-intro { color:#f5ead8; }
+.about-paragraph { color:rgba(255,253,248,.78); }
+.about-divider { background:#e8b875; }
+.about-images { padding:32px; background:#e6e9dc; }
+.about-img-wrapper { min-height:340px; border-radius:4px; }
+.about-img { object-position:center; }
+.about-image-caption { display:flex; justify-content:space-between; gap:10px; padding-top:14px; color:#52634f; font-size:.62rem; letter-spacing:.13em; }
+.text-link { display:inline-flex; gap:12px; align-items:center; margin-top:12px; color:#f0c58d; font-weight:600; font-size:.86rem; }
+.text-link span { font-size:1.2rem; transition:transform .2s ease; }
+.text-link:hover span { transform:translateX(5px); }
+.menu { background:var(--cream); padding-top:100px; }
+.menu-title { color:var(--primary-dark); }
+.menu-description { color:var(--muted-ink); }
+.menu-divider { background:#d6a467; }
+.fruvella-product-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; max-width:1250px; margin:0 auto; }
+.product-card { background:#fffdf8; border-radius:7px; overflow:hidden; box-shadow:0 12px 35px rgba(44,65,45,.09); transition:transform .3s ease, box-shadow .3s ease; }
+.product-card:hover { transform:translateY(-7px); box-shadow:0 18px 42px rgba(44,65,45,.15); }
+.product-photo { height:225px; position:relative; overflow:hidden; background:#e6e9dc; }
+.product-photo img { width:100%; height:100%; object-fit:cover; transition:transform .5s ease; }
+.product-card:hover .product-photo img { transform:scale(1.06); }
+.product-number { position:absolute; top:14px; left:14px; display:grid; place-items:center; width:34px; height:34px; border-radius:50%; background:rgba(255,253,248,.92); color:var(--primary-dark); font-size:.72rem; font-weight:700; }
+.product-card-info { padding:22px 20px 24px; }
+.product-tag { color:#a77b48; font-size:.59rem; font-weight:700; letter-spacing:.14em; margin-bottom:9px; }
+.product-card-info h3 { color:#2f5038; font-family:var(--font-heading); font-size:1.35rem; margin-bottom:9px; }
+.product-card-info p:not(.product-tag) { color:#68756a; font-size:.79rem; line-height:1.65; min-height:52px; }
+.product-price { display:block; border-top:1px solid #e9e5da; padding-top:13px; margin-top:15px; color:#426b4c; font-size:.7rem; font-weight:700; }
+.menu-footnote { max-width:1250px; margin:22px auto 0; color:#7a8278; font-size:.72rem; text-align:center; }
+.experience { background:#304e37; }
+.experience-title { color:var(--white); }
+.experience-subtitle { color:#f2d5a7; }
+.experience-description { color:rgba(255,253,248,.78); }
+.experience-divider { background:#e8b875; }
+.experience-image { padding-bottom:28px; }
+.experience-img { border-radius:5px; }
+.experience-image-label { position:absolute; right:-12px; bottom:0; background:#e7b777; color:#2d4833; padding:12px 18px; font-size:.62rem; font-weight:700; letter-spacing:.12em; }
+.experience-cta { display:inline-flex; gap:16px; align-items:center; margin-top:28px; color:#f2c887; font-size:.75rem; font-weight:700; letter-spacing:.13em; }
+.experience-cta span { font-size:1.2rem; }
+.order-steps { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; max-width:1250px; margin:80px auto 0; padding-top:32px; border-top:1px solid rgba(255,255,255,.2); }
+.order-step span { color:#e7b777; font-family:var(--font-heading); font-size:1.7rem; }
+.order-step h4 { margin:8px 0 5px; color:#fffdf8; font-family:var(--font-heading); font-size:1.25rem; }
+.order-step p { color:rgba(255,253,248,.7); font-size:.78rem; line-height:1.6; }
+.footer { background:#223a29; }
+.footer-watermark { color:rgba(255,255,255,.035); }
+.footer-logo-text { color:#fffdf8; font-family:var(--font-heading); font-size:2rem; letter-spacing:.18em; }
+.footer-brand-line { color:#d7b27d; margin-top:14px; font-size:.78rem; letter-spacing:.08em; }
+.footer-heading, .footer-col-title { color:#e8c18a; }
+.footer-newsletter-text, .footer-col ul li a { color:rgba(255,253,248,.7); }
+.footer-col ul li a:hover { color:#f0c58d; }
+.footer-contact-link { display:inline-flex; gap:12px; margin-top:18px; color:#f0c58d; font-size:.7rem; font-weight:700; letter-spacing:.12em; }
+.footer-divider { background:rgba(255,255,255,.17); }
+.footer-copy, .footer-email { color:rgba(255,253,248,.62); }
+.whatsapp-float { background:#fffdf8; }
+.whatsapp-label { color:#304e37; }
+.whatsapp-icon { background:#426b4c; }
+.contact-symbol { color:#fffdf8; font-size:1.6rem; }
+
+@media (max-width:1024px) {
+  .fruvella-product-grid { grid-template-columns:repeat(2,minmax(0,1fr)); max-width:760px; }
+  .product-photo { height:250px; }
+}
+@media (max-width:768px) {
+  .nav-links { background:var(--primary-dark); }
+  .hero-shade { background:linear-gradient(90deg,rgba(24,44,29,.78),rgba(34,57,38,.36)); }
+  .scroll-cue { display:none; }
+  .about-images { padding:20px; }
+  .about-img-wrapper { min-height:260px; }
+  .order-steps { grid-template-columns:repeat(2,1fr); margin-top:55px; row-gap:28px; }
+}
+@media (max-width:480px) {
+  .fruvella-product-grid { grid-template-columns:1fr; max-width:360px; }
+  .product-photo { height:250px; }
+  .product-card-info p:not(.product-tag) { min-height:0; }
+  .order-steps { gap:20px 14px; }
+  .order-step p { font-size:.72rem; }
+  .footer-watermark { font-size:4rem; }
+  .whatsapp-float { right:16px; bottom:18px; }
+}
+
+/* Reveal animation enhancement */
+.reveal-pending { opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .7s ease; }
+.reveal-pending.is-visible { opacity:1; transform:translateY(0); }
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *, *::before, *::after { animation-duration:.01ms !important; transition-duration:.01ms !important; }
+  .reveal-pending { opacity:1; transform:none; }
+}
+
+
+/* ===== TAHAP 2: CUSTOMER PRE-ORDER FLOW ===== */
+.order-section { padding:100px 6%; background:#f5f2e9; color:#304e37; }
+.order-heading { max-width:700px; margin:0 auto 48px; text-align:center; }
+.order-heading h2 { color:#2f5038; font:700 clamp(2.2rem,4vw,3.4rem)/1.2 var(--font-heading); }
+.order-heading > p:last-child { margin-top:12px; color:#68756a; font-size:.9rem; }
+.add-to-order { display:block; width:100%; margin-top:17px; padding:12px 14px; border:1px solid #426b4c; border-radius:3px; background:#426b4c; color:#fffdf8; font:600 .72rem var(--font-body); letter-spacing:.04em; cursor:pointer; transition:all .2s ease; }
+.add-to-order:hover { background:#304e37; transform:translateY(-1px); }
+.order-layout { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr); gap:28px; max-width:1120px; margin:auto; align-items:start; }
+.order-form,.order-summary { padding:clamp(22px,4vw,38px); border:1px solid #e1e3d7; border-radius:7px; background:#fffdf8; box-shadow:0 12px 35px rgba(44,65,45,.07); }
+.form-block + .form-block { margin-top:32px; padding-top:28px; border-top:1px solid #e9e9df; }
+.form-step { color:#a77b48; font-size:.62rem; font-weight:700; letter-spacing:.16em; }
+.form-block h3,.order-summary h3 { margin:7px 0 20px; color:#2f5038; font:700 1.5rem var(--font-heading); }
+.order-form > .form-block > label { display:block; margin:14px 0 7px; color:#52634f; font-size:.75rem; font-weight:600; }
+.order-form input[type=text],.order-form input[type=tel],.order-form textarea { width:100%; padding:13px 14px; border:1px solid #dce2d7; border-radius:3px; outline:none; background:#fff; color:#304e37; font:400 .8rem var(--font-body); }
+.order-form input:focus,.order-form textarea:focus { border-color:#789778; box-shadow:0 0 0 3px rgba(66,107,76,.1); }
+.order-form textarea { resize:vertical; }
+.fulfillment-options { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.choice-card { display:flex; align-items:flex-start; gap:10px; padding:14px; border:1px solid #dce2d7; border-radius:4px; cursor:pointer; }
+.choice-card:has(input:checked) { border-color:#426b4c; background:#f1f5ed; }
+.choice-card input { margin-top:4px; accent-color:#426b4c; }
+.choice-card strong,.choice-card small { display:block; }
+.choice-card strong { color:#304e37; font-size:.78rem; }
+.choice-card small { margin-top:3px; color:#788174; font-size:.65rem; }
+.submit-order,.copy-order { display:flex; justify-content:space-between; align-items:center; width:100%; margin-top:28px; padding:16px 18px; border:0; border-radius:3px; background:#426b4c; color:white; font:700 .72rem var(--font-body); letter-spacing:.08em; cursor:pointer; }
+.submit-order:hover,.copy-order:hover { background:#304e37; }
+.form-disclaimer { margin-top:12px; color:#899084; font-size:.65rem; line-height:1.6; }
+.order-summary { position:sticky; top:105px; }
+.summary-top { display:flex; justify-content:space-between; align-items:center; }
+.summary-count { color:#788174; font-size:.7rem; }
+.order-summary h3 { margin-bottom:12px; }
+.cart-items { border-top:1px solid #e9e9df; border-bottom:1px solid #e9e9df; padding:12px 0; }
+.empty-cart { padding:15px 0; color:#899084; font-size:.75rem; line-height:1.6; }
+.cart-row { display:grid; grid-template-columns:1fr auto; gap:12px; align-items:center; padding:10px 0; }
+.cart-row + .cart-row { border-top:1px solid #f0f0e9; }
+.cart-name { color:#405840; font-size:.76rem; font-weight:600; }
+.cart-controls { display:flex; align-items:center; gap:9px; }
+.cart-controls button { display:grid; place-items:center; width:26px; height:26px; border:1px solid #dce2d7; border-radius:50%; background:white; color:#426b4c; cursor:pointer; }
+.cart-qty { min-width:12px; color:#304e37; font-size:.75rem; text-align:center; }
+.summary-total { display:flex; justify-content:space-between; gap:12px; padding:18px 0; color:#68756a; font-size:.75rem; }
+.summary-total strong { color:#426b4c; font-size:.72rem; text-align:right; }
+.po-notice { padding:15px; border-left:3px solid #d6a467; background:#f7f4eb; }
+.po-notice strong { color:#405840; font-size:.72rem; }
+.po-notice p { margin-top:4px; color:#788174; font-size:.68rem; line-height:1.6; }
+.order-result { margin-top:20px; padding-top:18px; border-top:1px solid #e9e9df; }
+.order-result h4 { color:#2f5038; font:700 1.1rem var(--font-heading); }
+.order-result pre { overflow:auto; white-space:pre-wrap; margin-top:10px; padding:13px; background:#f5f5ef; color:#52634f; font: .68rem/1.65 var(--font-body); }
+.copy-order { justify-content:center; margin-top:10px; padding:12px; font-size:.65rem; }
+/* Primary WhatsApp action is visually distinct and stays directly below the generated receipt. */
+.order-result #sendWhatsApp { margin-top:16px; background:#218c55; color:#fff; justify-content:center; }
+.order-result #sendWhatsApp:hover { background:#176b40; }
+.order-result .copy-order { background:transparent; color:#426b4c; border:1px solid #426b4c; }
+.order-result .copy-order:hover { background:#eef3ed; color:#304e37; }
+@media(max-width:850px) { .order-layout { grid-template-columns:1fr; } .order-summary { position:static; } }
+@media(max-width:480px) { .order-section { padding:70px 5%; } .fulfillment-options { grid-template-columns:1fr; } .order-form,.order-summary { padding:21px; } }
+
+
+/* ===== TAHAP 3: FIXED PRICING & PO SCHEDULE ===== */
+.po-date-banner { display:flex; flex-direction:column; gap:6px; max-width:760px; margin:24px auto 0; padding:18px 22px; border:1px solid #dce5d6; border-left:4px solid #426b4c; border-radius:5px; background:#f3f6ee; color:#304e37; text-align:left; }
+.po-date-banner strong { font:700 1rem var(--font-heading); }
+.po-date-banner span { font-size:.82rem; font-weight:700; }
+.po-date-banner small { color:#68756a; font-size:.72rem; line-height:1.5; }
+.po-date-banner[data-state="closed"] { border-color:#eadbd4; border-left-color:#a75b45; background:#faf2ee; }
+.add-to-order:disabled,.submit-order:disabled { opacity:.55; cursor:not-allowed; transform:none; }
+.add-to-order:disabled:hover,.submit-order:disabled:hover { background:#426b4c; }
+.cart-line-price { display:block; margin-top:4px; color:#788174; font-size:.64rem; }
+
+/* Foto Mangga dan Buah Naga memenuhi seluruh frame menu */
+.product-mango .product-photo img,
+.product-dragon .product-photo img {
+  object-fit: cover;
+  object-position: center center;
+}
+
+/* Jaga ukuran foto tetap stabil saat kartu diarahkan */
+.product-mango:hover .product-photo img,
+.product-dragon:hover .product-photo img {
+  transform: none;
+}

@@ -1,0 +1,102 @@
+/* ===== EXPERIENCE SECTION ===== */
+.experience {
+    position: relative;
+    width: 100%;
+    background: #6b6575;
+    padding: 100px 5%;
+    overflow: hidden;
+}
+
+.experience-container {
+    display: flex;
+    align-items: center;
+    max-width: 1300px;
+    margin: 0 auto;
+    gap: 60px;
+}
+
+/* ===== EXPERIENCE TEXT ===== */
+.experience-text {
+    flex: 1;
+    max-width: 550px;
+}
+
+.experience-title {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.experience-divider {
+    width: 50px;
+    height: 2px;
+    background: var(--white);
+    margin-bottom: 30px;
+    border-radius: 2px;
+}
+
+.experience-subtitle {
+    font-family: var(--font-body);
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--white);
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+.experience-description {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.8;
+}
+
+/* ===== EXPERIENCE IMAGE ===== */
+.experience-image {
+    flex: 1;
+    max-width: 600px;
+    position: relative;
+}
+
+.experience-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    transition: transform 0.5s ease;
+}
+
+.experience-image:hover .experience-img {
+    transform: scale(1.02);
+}
+
+/* ===== RESPONSIVE - TABLET ===== */
+@media (max-width: 1024px) {
+    .experience { padding: 80px 4%; }
+    .experience-container { gap: 40px; }
+    .experience-title { font-size: 2.5rem; }
+    .experience-subtitle { font-size: 1.15rem; }
+}
+
+/* ===== RESPONSIVE - MOBILE ===== */
+@media (max-width: 768px) {
+    .experience { padding: 60px 4%; }
+    .experience-container { flex-direction: column; gap: 40px; }
+    .experience-text { max-width: 100%; }
+    .experience-title { font-size: 2rem; }
+    .experience-subtitle { font-size: 1.05rem; }
+    .experience-description { font-size: 0.95rem; }
+    .experience-image { max-width: 100%; }
+}
+
+@media (max-width: 480px) {
+    .experience { padding: 50px 3%; }
+    .experience-title { font-size: 1.7rem; }
+    .experience-divider { width: 40px; margin-bottom: 20px; }
+    .experience-subtitle { font-size: 1rem; margin-bottom: 20px; }
+    .experience-description { font-size: 0.9rem; line-height: 1.7; }
+}
